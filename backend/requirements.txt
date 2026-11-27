@@ -14,6 +14,7 @@ plotly
 # ==========================
 # Model Libraries
 # ==========================
+joblib
 xgboost
 shap
 
