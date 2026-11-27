@@ -32,4 +32,4 @@ python-multipart
 black
 ruff
 pytest
-pytest-cov
+pytest-cov 
