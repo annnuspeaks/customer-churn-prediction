@@ -17,3 +17,18 @@ select = [
 testpaths = ["tests"]
 python_files = ["test_*.py"]
 python_functions = ["test_*"]
+
+[project]
+name = "churnmatrix-backend"
+version = "1.0.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "pydantic",
+    "python-multipart",
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "joblib",
+]
